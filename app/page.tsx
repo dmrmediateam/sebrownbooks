@@ -51,7 +51,13 @@ export default function Home() {
               <i>CALDER</i> introduces top defenseman and NHL team captain Gage Calder, a man who’s spent years carrying the responsibility for everyone around him. When a potentially career-ending injury takes him off the ice, he’ll need the help of experienced physical therapist Julianne Shaw. As their feelings grow, they’ll have to weigh the potential consequences of their choice to be together.
             </p>
             <p className={styles.featureDates}>
-              <strong>Pre-order: November 30</strong>
+              <a
+                href="https://www.amazon.com/gp/product/B0HF44YCFK"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <strong>Preorder available on Amazon</strong>
+              </a>
               <br />
               Available: January 13
             </p>

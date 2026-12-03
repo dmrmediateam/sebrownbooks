@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faBook, faHockeyPuck } from '@fortawesome/free-solid-svg-icons'
+import { faBook, faHockeyPuck, faTablet } from '@fortawesome/free-solid-svg-icons'
 import styles from './page.module.css'
 
 export const metadata: Metadata = {
@@ -33,6 +33,17 @@ export default function Links() {
 
             <div className={styles.linksContent}>
               <ul className={styles.connectList}>
+                <li className={styles.recentPost}>
+                  <FontAwesomeIcon icon={faTablet} className={styles.lineIcon} aria-hidden="true" /> Preorder{' '}
+                  <a
+                    href="https://www.amazon.com/gp/product/B0HF44YCFK"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.connectLink}
+                  >
+                    <i>CALDER</i>
+                  </a>
+                </li>
                 <li className={styles.recentPost}>
                   <FontAwesomeIcon icon={faBook} className={styles.lineIcon} aria-hidden="true" /> Purchase{' '}
                   <a

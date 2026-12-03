@@ -43,7 +43,14 @@ export default function Calder() {
               </div>
               <hr className={styles.sidebarDivider} />
               <div className={styles.buyStack}>
-                <h2 className={styles.buyStackHeading}>Pre-order: November 30</h2>
+                <a
+                  href="https://www.amazon.com/gp/product/B0HF44YCFK"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.buyButton}
+                >
+                  Preorder Available on Amazon
+                </a>
                 <h2 className={styles.buyStackHeading}>Available: January 13</h2>
               </div>
             </div>

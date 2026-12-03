@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faTablet } from '@fortawesome/free-solid-svg-icons'
 import styles from './page.module.css'
 
 export const metadata: Metadata = {
@@ -56,10 +58,20 @@ export default function ThePittsburghForgeSeries() {
               </Link>
 
               <p className={styles.bookDates}>
-                <strong>Pre-order: November 30</strong>
-                <br />
                 Available: January 13
               </p>
+
+              <div className={styles.purchaseLinks}>
+                <a
+                  href="https://www.amazon.com/gp/product/B0HF44YCFK"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.purchaseLink}
+                >
+                  <FontAwesomeIcon icon={faTablet} aria-hidden="true" />
+                  <span>Preorder available on Amazon</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
