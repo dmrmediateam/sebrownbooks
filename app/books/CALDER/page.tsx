@@ -61,18 +61,18 @@ export default function Calder() {
                 <h2 className={styles.sectionHeading}>About the Book</h2>
                 <div className={styles.description}>
                   <p>
-                    <strong>Gage</strong><br />
+                    <strong>GAGE</strong><br />
                     I’m the captain of the Pittsburgh Forge. A top defenseman in the NHL. My life has centered around hockey since I learned to walk. The team considers me the reliable one. The one who carries the responsibility for everyone else. That is, until my hip takes me off the ice. Maybe permanently.
                   </p>
                   <p>
                     When Coach sends me to get checked out, I meet Julianne. She’s supposed to help heal my body. I don’t expect to fall for her. I don’t want to. But the more I get to know and trust her, the more I want to be near her. The more I lean on her.
                   </p>
                   <p>
-                    <strong>Julianne</strong><br />
-                    I’m a physical therapist who believes that people are messy and bodies make sense. Working with elite athletes, even the hot ones, is a daily occurrence. But I’ve never fallen for one of my patients before. Then Gage Calder walks into my clinic.
+                    <strong>JULIANNE</strong><br />
+                    I’m a physical therapist who believes that people are messy and bodies make sense. Working with elite athletes is a daily occurrence. But I’ve never fallen for one of my patients before. Then Gage Calder walks into my clinic.
                   </p>
                   <p>
-                    I’ve gotten to know him outside the clinic and spent time with his teammates. I don’t care that he’s a professional hockey player. I just want…him. To talk to, to share my day with, to work through the hard things with.
+                    I’ve gotten to know him outside of our sessions and spent time with his teammates. I don’t care that he’s a professional hockey player. I just want…him. To talk to, to share my day with, to work through the hard things with.
                   </p>
                   <p>
                     The problem is, I’m making decisions that could put my career at risk. How much of everything I’ve worked for am I willing to risk to be with him?
